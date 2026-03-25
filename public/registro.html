@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>REGISTRO</title>
+</head>
+<div class="fuego">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+<body>
+    <div class="contenedor">
+        <h2>¡REGSITRO AL JUEGO!</h2>
+        <p>REGISTRATE Y EMPIEZA A JUGAR</p>
+        
+        <form action="/guardar" method="post">
+            <label for="nombre">Nickname (Nombre dentro del juego):</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. ElDui" required><br><br>
+
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo" placeholder="ElDui@correo.com" required><br><br>
+
+            <label for="plataforma">Plataforma de juego:</label>
+            <select id="plataforma" name="plataforma" required>
+                <option value="PC">PC</option>
+                <option value="PlayStation">PlayStation 5</option>
+                <option value="Xbox">Xbox</option>
+                <option value="Mobile">Mobile</option>
+                <option value="Mobile">Nintendo switch2</option>
+            </select><br><br>
+
+            <label>
+                <input type="checkbox" name="novedades" value="1" checked> 
+                Deseo recibir noticias y actualizaciones del juego.
+            </label><br><br>
+
+            <button type="submit">Unirse a la aventura</button>
+        </form>
+
+        <a href="/listar">Ver jugadores registrados</a>
+    </div>
+</body>
+
+</html>

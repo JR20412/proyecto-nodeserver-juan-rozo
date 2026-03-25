@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Usuarios de Albion</title>
+    <style>
+        @import url('https://fonts.googleapis.com');
+        
+        body {
+            background: 
+                linear-gradient(rgba(0, 0, 0, 0.5), rgba(74, 59, 13, 0.7)), 
+                url('./img/FONDO.jpeg'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #e0d8d0;
+            font-family: 'Cinzel', serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: left;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* --- PANTALLA DE INICIO (OVERLAY) --- */
+        #intro-overlay {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 3000;
+            cursor: pointer;
+            transition: opacity 1.5s ease;
+        }
+
+        #intro-overlay h2 {
+            color: rgb(255, 255, 255);
+            letter-spacing: 5px;
+            font-size: 1.8em;
+        }
+
+        @keyframes palpitar {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+
+        .hidden {
+            opacity: 0 !important;
+            pointer-events: none;
+        }
+
+        @keyframes flotar {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .btn-entrar {
+            padding: 15px 40px;
+            border: 2px solid #bb1a1a;
+            background: transparent;
+            color: #ffffff;
+            font-family: 'Cinzel', serif;
+            font-size: 1.5em;
+            text-decoration: none;
+            transition: 0.3s;
+            letter-spacing: 3px;
+            cursor: pointer;
+        }
+
+        .btn-entrar:hover {
+            background: #d84d4d;
+            color: #000;
+            box-shadow: 0 0 30px #cc0202;
+        }
+
+        .fuego span {
+            position: absolute; bottom: -50px; background: #e7c00e;
+            box-shadow: 0 0 10px #f1e20d; border-radius: 50%;
+            animation: subir 2s infinite linear; opacity: 0;
+        }
+
+        @keyframes subir {
+            0% { transform: translateY(0); opacity: 0; }
+            50% { opacity: 0.5; }
+            100% { transform: translateY(-110vh); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    
+    <img src="./img/logo3.png" alt="" class="logo3">
+
+    <h1>¡CONOCE A TODOS LOS HABITANTES DE ESTA AVENTURA! </h1>
+    
+    <a href="javascript:void(0)" class="btn-entrar" id="btnRegistro">¡REGISTRATE AQUI!</a>
+
+    <script>
+        const overlay = document.getElementById('intro-overlay');
+        const btnRegistro = document.getElementById('btnRegistro');
+
+        // Al hacer click en REGISTRARSE
+        btnRegistro.addEventListener('click', (e) => {
+
+            setTimeout(() => {
+                window.location.href = "/registro";
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
